@@ -1,10 +1,10 @@
 # Hola, soy Andrés Bolaños 👋
 
-**Desarrollador backend · Java y Spring Boot · APIs, integraciones y automatización con n8n**
+**Desarrollador backend · Node.js y Python · APIs, integraciones y automatización con n8n**
 
 Conecto sistemas, automatizo procesos y construyo backends que se pueden mantener. Soy ingeniero senior de aplicaciones en el sector financiero: integro sistemas mediante servicios web y trabajo con AS400, GeneXus y SQL Server, con exigencias reales de seguridad, trazabilidad y auditoría.
 
-*Backend developer from Colombia. I build APIs, integrations and automations with Java, Node.js and n8n.*
+*Backend developer from Colombia. I build APIs, integrations and automations with Node.js, Python and n8n.*
 
 📍 Colombia · Disponible para proyectos freelance
 
@@ -29,7 +29,7 @@ Dos bots de Telegram activos: uno recoge requerimientos de proyectos y otro mode
 
 | Área | Herramientas |
 |---|---|
-| Backend | Java, Spring Boot, Node.js, Express, Python |
+| Backend | Node.js, Express, Python, Java, Spring Boot |
 | Bases de datos | SQL Server, PostgreSQL, MySQL, MongoDB |
 | Sistemas empresariales | AS400, GeneXus, Bantotal, DB2 |
 | Automatización e infraestructura | n8n, Docker, GitHub Actions |
